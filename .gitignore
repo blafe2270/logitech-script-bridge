@@ -2,3 +2,5 @@ build*/
 .vs/
 out/
 *.ini
+__pycache__/
+*.pyc
