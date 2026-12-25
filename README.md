@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Blake12609/logitech-script-bridge/releases/latest"><img src="https://img.shields.io/github/v/release/Blake12609/logitech-script-bridge?label=download&color=4f8cff" alt="latest release"></a>
-  <a href="https://github.com/Blake12609/logitech-script-bridge/actions/workflows/build.yml"><img src="https://github.com/Blake12609/logitech-script-bridge/actions/workflows/build.yml/badge.svg" alt="build"></a>
+  <a href="https://github.com/blafe2270/logitech-script-bridge/releases/latest"><img src="https://img.shields.io/github/v/release/blafe2270/logitech-script-bridge?label=download&color=4f8cff" alt="latest release"></a>
+  <a href="https://github.com/blafe2270/logitech-script-bridge/actions/workflows/build.yml"><img src="https://github.com/blafe2270/logitech-script-bridge/actions/workflows/build.yml/badge.svg" alt="build"></a>
   <img src="https://img.shields.io/badge/Windows-64--bit%20%7C%2032--bit-0078d4" alt="Windows 64-bit and 32-bit">
   <img src="https://img.shields.io/badge/Android-8%2B-3ddc84" alt="Android 8 and newer">
   <img src="https://img.shields.io/badge/portable-no%20install-3fb950" alt="portable">
@@ -36,7 +36,7 @@ There's no installer, no .NET and no Python, and it has no dependencies beyond W
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/Blake12609/logitech-script-bridge/releases/latest)**:
+Get the latest version from the **[Releases page](https://github.com/blafe2270/logitech-script-bridge/releases/latest)**:
 
 | File | For |
 |------|-----|
@@ -142,7 +142,7 @@ mouse ──► MAKCU ──► PC            the PC only sees a normal mouse
           phone running Script Bridge
 ```
 
-1. Install `LogitechScriptBridge-android.apk` from the [Releases page](https://github.com/Blake12609/logitech-script-bridge/releases/latest).
+1. Install `LogitechScriptBridge-android.apk` from the [Releases page](https://github.com/blafe2270/logitech-script-bridge/releases/latest).
    Android asks you to allow installing apps from your browser or file manager the first time.
 2. Plug the MAKCU into the PC as usual and your mouse into the MAKCU. Then connect the MAKCU's **COM** port
    to the phone with a USB-C OTG cable or adapter. The app switches the MAKCU to 4 Mbaud by itself,
